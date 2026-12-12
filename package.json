@@ -1,0 +1,17 @@
+{
+  "name": "minimal-weights-course",
+  "private": true,
+  "type": "module",
+  "description": "Minimal Weights — build muscle and strength fast with a 2 × 10 kg dumbbell set. Free course site (VitePress).",
+  "scripts": {
+    "docs:dev": "vitepress dev docs",
+    "docs:build": "vitepress build docs",
+    "docs:preview": "vitepress preview docs",
+    "verify:videos": "node scripts/verify-videos.mjs",
+    "verify:lessons": "node scripts/verify-lessons.mjs"
+  },
+  "devDependencies": {
+    "vitepress": "^1.6.4",
+    "vue": "^3.5.13"
+  }
+}
