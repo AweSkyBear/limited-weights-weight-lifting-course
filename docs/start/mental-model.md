@@ -140,6 +140,12 @@ Nothing in that week is fancy. It works because every part of the loop is presen
   ]"
 />
 
+## 🎬 Watch (optional)
+
+The same big picture from beginner to advanced: tension, effort, volume, progression and recovery.
+
+<VideoEmbed id="lu_BObG6dj8" title="How To Build Muscle (Explained In 5 Levels)" author="Jeff Nippard" />
+
 ## Common mistakes
 
 - **Using soreness as the scoreboard.** You will stop being sore long before you stop growing.

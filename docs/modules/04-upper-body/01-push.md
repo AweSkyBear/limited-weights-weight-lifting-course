@@ -250,6 +250,12 @@ Rest 1.5–2 minutes between push-up sets. Log reps for each set — the log tel
   ]"
 />
 
+## 🎬 Watch (optional)
+
+Elbow angle, hand position and tempo cues for push-ups that grow the chest.
+
+<VideoEmbed id="MO10KOoQx5E" title="The Perfect Push-Up To Build Muscle (AVOID THESE MISTAKES!)" author="Jeremy Ethier" />
+
 ## Common mistakes
 
 - **Treating the dumbbell press as the main chest exercise.** Once you can press 10 kg for 25+

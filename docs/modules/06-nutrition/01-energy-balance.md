@@ -168,6 +168,12 @@ whatever it is.
   ]"
 />
 
+## 🎬 Watch (optional)
+
+A real day of eating in a small surplus, showing how flexible a lean bulk can be.
+
+<VideoEmbed id="8BKbu_s8p1Q" title="How To Eat To Build Muscle and Lose Fat (Lean Bulking Full Day Of Eating)" author="Jeff Nippard" />
+
 ## Common mistakes
 
 - **Reacting to one weigh-in.** A 1 kg jump after a salty dinner is water. Only the 2-week average

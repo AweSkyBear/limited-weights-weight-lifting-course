@@ -197,6 +197,12 @@ steps of +2.
   ]"
 />
 
+## 🎬 Watch (optional)
+
+A discussion of weekly set volume, where it helps and where it stops helping.
+
+<VideoEmbed id="iwCRVl9H00A" title="How Many Sets You Should Do For Maximum Muscle Growth (ft. Dr Mike Israetel)" author="Stronger By Science" />
+
 ## Common mistakes
 
 - **Counting easy sets.** Sets stopped 5+ reps short of failure are not volume. Fix effort before

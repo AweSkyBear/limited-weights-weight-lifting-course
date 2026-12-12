@@ -238,6 +238,12 @@ after your rows are enough for most people.
   ]"
 />
 
+## 🎬 Watch (optional)
+
+Common one-arm dumbbell row errors and how to fix them.
+
+<VideoEmbed id="gfUg6qWohTk" title="STOP F*cking Up Dumbbell Rows (PROPER FORM!)" author="ATHLEAN-X" />
+
 ## Common mistakes
 
 - **Jerking the dumbbell up.** Momentum and torso twist make 10 kg feel easy and take the back out of

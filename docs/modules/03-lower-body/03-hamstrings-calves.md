@@ -192,6 +192,12 @@ Realistic loading: bodyweight, 15–25 reps. Pairs well with calf raises in a su
   ]"
 />
 
+## 🎬 Watch (optional)
+
+Setup, easier and harder versions, and how to program Nordic curls at home.
+
+<VideoEmbed id="_e9vFU9-tkc" title="How to Set Up, Perform, and Program Nordic Hamstring Curls" author="E3 Rehab" />
+
 ## Common mistakes
 
 - **Skipping knee-flexion work** because "RDLs cover hamstrings". They do not cover all of them.

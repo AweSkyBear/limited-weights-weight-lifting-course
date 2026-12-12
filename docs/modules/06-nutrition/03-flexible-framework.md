@@ -184,6 +184,12 @@ If you "eat loads" but cannot gain weight, these help, in order of effect:
   ]"
 />
 
+## 🎬 Watch (optional)
+
+Habit-based eating without counting, which matches the flexible framework in this lesson.
+
+<VideoEmbed id="vuwrIeXdxBk" title="How To Get Lean Without Tracking Macros or Dieting (Science Explained)" author="Jeff Nippard" />
+
 ## Common mistakes
 
 - **Majoring in the minors.** Worrying about meal timing or supplements while protein is low and

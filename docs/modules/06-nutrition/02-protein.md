@@ -152,6 +152,12 @@ a bowl of Greek yoghurt, quark or cottage cheese in the evening is an easy way t
   ]"
 />
 
+## 🎬 Watch (optional)
+
+How much protein, how often, and which details matter less than people think.
+
+<VideoEmbed id="Pok0Jg2JAkE" title="The Smartest Way To Use Protein To Build Muscle (Science Explained)" author="Jeff Nippard" />
+
 ## Common mistakes
 
 - **Guessing instead of checking once.** Track protein for three normal days; most people find they

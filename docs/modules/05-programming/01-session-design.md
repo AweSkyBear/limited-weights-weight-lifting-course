@@ -181,6 +181,12 @@ the end of this module walks you through it.
   ]"
 />
 
+## 🎬 Watch (optional)
+
+How to get most of the results from short, focused sessions, the same approach this course uses.
+
+<VideoEmbed id="xc4OtzAnVMI" title="How To Train Like A Minimalist (More Gains In Less Time)" author="Jeff Nippard" />
+
 ## Common mistakes
 
 - **Starting with the fun stuff.** Curls first, split squats last means your most important lift

@@ -126,6 +126,12 @@ week is logged, and the plan adjusts as soon as an exercise gets too easy.
   ]"
 />
 
+## 🎬 Watch (optional)
+
+A short tour of the research showing light loads build muscle when sets are taken close to failure.
+
+<VideoEmbed id="m6EGAn4FlLg" title="Light Weights vs Heavy Weights for Muscle Growth" author="Jeremy Ethier" />
+
 ## Common mistakes
 
 - **Counting reps instead of judging effort.** "3 × 10" is meaningless with a light weight unless

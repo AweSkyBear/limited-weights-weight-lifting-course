@@ -153,6 +153,12 @@ Each change bought several weeks of rep progress. That is how a 10 kg set keeps 
   ]"
 />
 
+## 🎬 Watch (optional)
+
+Why overload is more than adding weight: reps, sets, range and difficulty all count, which is the idea behind the ladder.
+
+<VideoEmbed id="HiJ1uLuTNxo" title="What EXACTLY Is Progressive Overload?" author="PictureFit" />
+
 ## Common mistakes
 
 - **Adding reps forever.** Past about 30 reps at 2 RIR, change the exercise instead.
